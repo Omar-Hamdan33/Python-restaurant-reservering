@@ -16,3 +16,7 @@ Een desktopapplicatie voor het beheren van restaurantreserveringen, gebouwd met 
 - Rechtermuisklik op reservering voor details of verwijderen
 - Bekijk tafels via de "Tafels" knop
 
+
+
+https://github.com/user-attachments/assets/8872f428-66b7-41e9-a94e-ebe1f7997471
+
